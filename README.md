@@ -47,3 +47,6 @@ The design configuration uses `CLKS_PER_BIT = 5208`. For faster simulation, the 
 | `8'h55` | `8'h55` | PASS |
 
 The observed waveform confirms that `rx_valid` indicates successful reception and `tx_done` indicates that transmission is complete.
+## Simulation Waveform
+
+[![UART loopback simulation waveform](images/UART.png)](images/UART.png)
